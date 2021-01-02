@@ -1,0 +1,1 @@
+Quick link to [Firebase](https://firebase.google.com).
